@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Meal Planner",
+    "slug": "meal-planner",
+    "version": "1.0.0",
+    "scheme": "mealplanner",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jamiejack.mealplanner"
+    },
+    "android": {
+      "package": "com.jamiejack.mealplanner"
+    },
+    "plugins": ["expo-router"]
+  }
+}
